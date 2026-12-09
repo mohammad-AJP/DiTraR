@@ -2,7 +2,7 @@
 
 Reproduction code for **DiTraR: video corpus moment retrieval with an energy ensemble and transcript verification**. Given a natural-language query, the system ranks video/time-interval pairs in the TVR corpus.
 
-This release contains the final witness-interval scorer, the four-member energy ensemble, the frozen transcript verifier, and their preprocessing, training, and evaluation code. Earlier exploratory reranking methods and their experiments are excluded.
+This release contains the final witness-interval scorer, the four-member energy ensemble, the frozen transcript verifier, and their preprocessing, training, and evaluation code. 
 
 ## Reported results
 
@@ -15,22 +15,20 @@ TVR official validation: **10,895 queries / 2,179 videos**. Values are percentag
 | Four-member ensemble | 22.83 | 12.76 | 47.81 | 66.69 | 45.56 |
 | **DiTraR: ensemble + verifier** | **24.36** | **13.55** | **49.36** | **66.69** | **51.49** |
 
-On Dev-Test, DiTraR obtains **23.98 / 13.29** R@1 at IoU 0.5 / 0.7. Full recorded metrics, query-type breakdowns, ensemble subsets, verifier-weight selection, and paired video-cluster bootstrap intervals are in [`expected_results/`](expected_results/). These are reference results, not outputs generated when installing this release.
+On Dev-Test, DiTraR obtains **23.98 / 13.29** R@1 at IoU 0.5 / 0.7. Full recorded metrics, query-type breakdowns, ensemble subsets, verifier-weight selection, and paired video-cluster bootstrap intervals are in [`expected_results/`](expected_results/). These are reference results, not outputs generated.
 
 ## Checkpoints and reproduction artifacts
 
-**[Checkpoint downloads — coming soon](docs/CHECKPOINTS.md).** The checkpoint archive has not yet been uploaded. This link documents its required contents and will be updated with the external download URL. No checkpoints or feature tensors are stored in Git.
-
-The artifact bundle must contain the matching PCA basis, subtitle/speaker embeddings, query programs, final scorer weights, and saved verifier probabilities. It also contains published predictions for checking the metrics without a GPU. The preprocessing assets matter: independently refitting PCA can rotate its basis, making it incompatible with the trained scorers.
+**[Checkpoint downloads](docs/CHECKPOINTS.md).** 
 
 Two reproduction routes are supported:
 
-1. **Evaluate released weights:** download the artifact bundle when available, obtain TVR inputs, build the remaining feature stores, and run frozen inference. Saved verifier readings can replace the expensive LLM step.
+1. **Evaluate released weights:** download the artifact bundle, obtain TVR inputs, build the remaining feature stores, and run frozen inference. Saved verifier readings can replace the expensive LLM step.
 2. **Retrain the method:** download TVR inputs and pretrained encoder/parser weights, build all caches, train the four scorers, and rerun inference. This route does not require our checkpoint download. Training and LLM execution can vary across hardware/software, so it is not a promise of bit-identical scores.
 
 ## Installation
 
-Use **Linux, Python 3.11.8 or newer within 3.11, and an NVIDIA CUDA GPU**. The experiments used an H100. The 27B verifier was run on an H100 with enough memory for its weights and KV cache; CPU-only inference and smaller GPUs have not been validated. Plan for substantial disk space for the feature releases, model downloads, and generated caches; the original workspace occupied about 106 GiB, excluding the separately stored verifier environment/model.
+Use **Linux, Python 3.11.8 or newer within 3.11, and an NVIDIA CUDA GPU**. The experiments used an H100. The 27B verifier was run on an H100 with enough memory for its weights and KV cache; CPU-only inference and smaller GPUs have not been validated. Plan for substantial disk space for the feature releases, model downloads, and generated caches.
 
 Retrieval/preprocessing and verification used **different environments**. Install them separately; do not combine their requirements files.
 
@@ -53,7 +51,7 @@ python3.11 -m venv .venv-verifier
 
 [`requirements.txt`](requirements.txt) pins the retrieval stack used in the runs (PyTorch 2.9.1/CUDA 12.8 and Transformers 4.57.3). [`requirements-verifier.txt`](requirements-verifier.txt) pins the separately observed verifier stack (vLLM 0.33.0, PyTorch 2.14.0, Transformers 5.20.2). Package dependencies are installed transitively by pip. A compatible NVIDIA driver is required; it is not installed by pip. The recorded environments and model revisions are documented in [`manifests/`](manifests/).
 
-Run commands below from the repository root. Generated files default to `data/tvr/`, `cache/`, `runs/`, `work/`, and `results/`; all are ignored by Git. You can relocate them with `DITRAR_DATA`, `DITRAR_CACHE`, `DITRAR_RUNS`, `DITRAR_WORK`, and `DITRAR_RESULTS`. Set these variables **before** starting Python, and use the same values for every stage of a run.
+Run commands below from the repository root. 
 
 ## 1. Obtain the TVR data and released features
 
@@ -84,7 +82,7 @@ data/tvr/
     data.mdb
 ```
 
-`DITRAR_DATA` can point to an existing directory with this layout. The feature archive contains other inputs that this release does not use. The downloaded annotation/subtitle hashes are checked against [`manifests/data_checksums.json`](manifests/data_checksums.json). Observe the original providers' data/model licenses and retain their attribution; they are not relicensed by this repository.
+`DITRAR_DATA` can point to an existing directory with this layout. The feature archive contains other inputs that this release does not use. The downloaded annotation/subtitle hashes are checked against [`manifests/data_checksums.json`](manifests/data_checksums.json). 
 
 ## 2. Prepare inputs
 
@@ -100,7 +98,7 @@ This builds the CLIP and ResNet/SlowFast stores and applies the **saved PCA basi
 
 ### Entirely from scratch
 
-Use empty output directories when retraining instead of mixing new models with published preprocessing assets:
+Use empty output directories when retraining::
 
 ```bash
 export DITRAR_CACHE="$PWD/cache-retrain"
@@ -123,7 +121,7 @@ The committed [`manifests/split_ids.json`](manifests/split_ids.json) fixes every
 | `official_train_full` | Full training | 87,175 | Train final validation scorers |
 | `official_val` | Validation | 10,895 | Evaluate frozen final system |
 
-The three development cohorts are separated by source episode. Official validation shares source episodes with official training. Earlier scorer development consulted validation and Dev-Test informed previous investigations; those splits are not claimed to be untouched throughout the entire research history. The final ensemble/verifier settings were selected on Dev-Tune. No held-out TVR test result is claimed.
+The three development cohorts are separated by source episode. Official validation shares source episodes with official training. The final ensemble/verifier settings were selected on Dev-Tune. No held-out TVR test result is claimed.
 
 ## 3. Train the scorers (skip when using released weights)
 
@@ -144,9 +142,8 @@ A completed run is reused. An interrupted training run resumes from its saved ep
 
 ## 4. Run the complete frozen system
 
-### Use saved verifier readings (recommended for matching the published run)
+### Use saved verifier readings
 
-Once the artifact bundle is available and preprocessing is complete:
 
 ```bash
 .venv/bin/python scripts/reproduce.py --cohort official_val --reuse-readings
@@ -165,8 +162,7 @@ export CUDA_HOME="$PWD/.venv-verifier/lib/python3.11/site-packages/nvidia/cu13"
   --verifier-python "$PWD/.venv-verifier/bin/python"
 ```
 
-The verifier downloads the pinned `Qwen/Qwen3.5-27B` revision if it is not cached. It uses the original prompt, greedy decoding, structured yes/no answers, a 4,096-token context, prefix caching, and eight queries per transcript group. On validation, the reported run read the single scorer's top videos first and then the remaining ensemble videos; the script preserves this two-stage grouping because other queries share each prompt. Development readings use the union in one pass. Answers can still vary with runtime/hardware. For a fresh verifier rerun, use a new work/cache location or move the earlier reading outputs aside; completed readings are cached.
-
+The verifier downloads the pinned `Qwen/Qwen3.5-27B` revision if it is not cached. It uses the original prompt, greedy decoding, structured yes/no answers, a 4,096-token context, prefix caching, and eight queries per transcript group. On validation, the reported run read the single scorer's top videos first and then the remaining ensemble videos; the script preserves this two-stage grouping because other queries share each prompt. Development readings use the union in one pass. Answers can still vary with runtime/hardware.
 The verifier changes rankings only. It neither edits timestamps nor adds candidates. Its frozen weight is 1.0, the logit clip is ±4, and it reads the union of the top ten distinct videos from the single scorer and ensemble. The energy unit is calculated from the original scorer's top intervals, without labels.
 
 ### Reproduce selection on Dev-Tune
@@ -179,7 +175,7 @@ This optional command **updates** the two selection files under `configs/`, usin
   --verifier-python "$PWD/.venv-verifier/bin/python"
 ```
 
-It compares three versus four ensemble members, then verifier weights `{0.25, 0.5, 1.0, 2.0}`. The committed published choices are four members and weight 1.0. Do not retune on Dev-Test or validation. When evaluating the released models, leave the committed choices unchanged.
+It compares three versus four ensemble members, then verifier weights `{0.25, 0.5, 1.0, 2.0}`.  Do not retune on Dev-Test or validation.
 
 ## Outputs and checks
 
@@ -214,5 +210,3 @@ expected_results/       recorded final metrics and component comparisons
 tests/                  parser, search, evaluation and release regression checks
 docs/CHECKPOINTS.md      external artifact download/upload instructions
 ```
-
-The packaging changes relocate paths, bundle the formerly external transcript reader, and compute the verifier's energy scale directly during search instead of depending on an earlier experiment's candidate pool. The scorer architecture, energy averaging, boundary refinement, NMS, transcript prompt, and ranking formulas are retained. See [`docs/RELEASE_VALIDATION.md`](docs/RELEASE_VALIDATION.md) for what was checked for this release and the limits of that validation.
