@@ -1,0 +1,16 @@
+{
+ "frozen_utc": "2026-11-17T07:33:55Z",
+ "developed_on": "dev_select",
+ "lambdas_tried": [
+  0.25,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "selection_rule": "on dev_select: largest mean of the two overall R@1 (IoU 0.5 and 0.7) of ENS+LLM; ties: smaller weight; the same weight is used for A+LLM",
+ "selected_lambda": 1.0,
+ "top_videos_read": 10,
+ "logit_clip": 4.0,
+ "reader": "Qwen/Qwen3.5-27B, bundled grouped transcript reader, original prompt",
+ "ensemble_file": "ensemble_dev_select__ENS4.jsonl"
+}

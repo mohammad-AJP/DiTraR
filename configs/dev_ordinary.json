@@ -1,0 +1,17 @@
+{
+  "parser_mode": "ordinary",
+  "use_parser_priors": false,
+  "epochs": 8,
+  "eval_cohorts": [
+    "dev_select",
+    "dev_confirm"
+  ],
+  "model": {
+    "evidence_budget": [
+      2.5,
+      1.6,
+      1.1
+    ]
+  },
+  "name": "dev_ordinary"
+}

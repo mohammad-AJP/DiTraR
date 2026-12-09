@@ -1,0 +1,12 @@
+{
+  "research_commit": "c5c72a3399747a69efb2cbb41937acdd905e9790",
+  "source_sha256": {
+    "study2/src/s2/model.py": "de09661e33b820542a814cf14fdeed246e3cc5652bb5b41d2be0b4d77f7c0e7f",
+    "study2/src/s2/train.py": "da0d1ec41eda03882431ac6a0e641dd2e3fe439dbf4f3f65abdb06439892bbff",
+    "study2/src/s2/search.py": "c29b6a6430cf8e7ddeb863f53c4839bdb8ae0751a9956ab1b58064d5c955cbc5",
+    "experiments/new_approach_check/ensemble.py": "b630ba3be66f1bcdf43edcac07eef38ad41aa78106f0b96230993901303c6adf",
+    "experiments/new_approach_check/selector.py": "e33f84d2439e5dfc0b31aabfe8bd3fe384846c5cd414bcf6e10149dbbf9ffa2a",
+    "experiments/new_approach_check/llm_read.py": "670a1278207787518d68787550d70b5576c308abd47438acc52c18d1432a9106"
+  },
+  "notes": "Self-contained final-system release; source paths are provenance only, not runtime dependencies."
+}

@@ -1,0 +1,15 @@
+{
+  "parser_mode": "ordinary",
+  "use_parser_priors": false,
+  "epochs": 8,
+  "train_cohort": "official_train_full",
+  "eval_cohorts": [],
+  "model": {
+    "evidence_budget": [
+      2.5,
+      1.6,
+      1.1
+    ]
+  },
+  "name": "val_ordinary"
+}

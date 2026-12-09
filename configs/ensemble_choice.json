@@ -1,0 +1,15 @@
+{
+ "subset": "ENS4",
+ "members": [
+  "dev_program",
+  "dev_seed",
+  "dev_ordinary",
+  "dev_whole"
+ ],
+ "chosen_on": "dev_select",
+ "mean_R1_by_subset": {
+  "ENS3": 16.3602599814299,
+  "ENS4": 16.824512534818943
+ },
+ "rule": "largest mean of overall R@1 at IoU 0.5 and 0.7 among the growing ensembles; equal weights, nothing else tuned"
+}

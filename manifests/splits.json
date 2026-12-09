@@ -1,0 +1,74 @@
+{
+ "seed": 20261115,
+ "strategy": "episodes shuffled per show with random.Random(seed); greedy fill of dev_select then dev_confirm to a show-proportional target of 1000 videos each; remaining episodes form train_fit",
+ "cohorts": {
+  "train_fit": {
+   "queries": 76620,
+   "videos": 15324,
+   "episodes": 812,
+   "shows": {
+    "castle": 3301,
+    "friends": 3736,
+    "grey": 1007,
+    "house": 3259,
+    "met": 1062,
+    "bbt": 2959
+   },
+   "query_types": {
+    "v": 56961,
+    "t": 6974,
+    "vt": 12685
+   },
+   "desc_ids_sha256": "e229614996b214b53e2b113d18aa8db9b06a14c036a52aff72d100da5c34772a"
+  },
+  "dev_select": {
+   "queries": 5385,
+   "videos": 1077,
+   "episodes": 57,
+   "shows": {
+    "castle": 227,
+    "friends": 261,
+    "grey": 79,
+    "house": 219,
+    "met": 81,
+    "bbt": 210
+   },
+   "query_types": {
+    "v": 3987,
+    "vt": 911,
+    "t": 487
+   },
+   "desc_ids_sha256": "fae51b1aec97f03b349168b20047466cff3fd424b92a68638b2510bd304d3d01"
+  },
+  "dev_confirm": {
+   "queries": 5170,
+   "videos": 1034,
+   "episodes": 55,
+   "shows": {
+    "castle": 216,
+    "friends": 250,
+    "grey": 67,
+    "house": 227,
+    "met": 79,
+    "bbt": 195
+   },
+   "query_types": {
+    "v": 3797,
+    "t": 495,
+    "vt": 878
+   },
+   "desc_ids_sha256": "1a5f05d86f004df9578065270e2123688ccfeeb7fe8dbc2e257a51fd9f607074"
+  }
+ },
+ "episode_overlap": {
+  "train_fit&dev_select": 0,
+  "train_fit&dev_confirm": 0,
+  "dev_select&dev_confirm": 0
+ },
+ "official_val": {
+  "queries": 10895,
+  "videos": 2179,
+  "role": "final evaluation only"
+ },
+ "note": "Development cohorts hold out whole episodes, whereas every official validation episode also occurs in official train. Development scores are therefore not comparable with validation scores; they are used only to choose between variants."
+}

@@ -1,0 +1,9 @@
+{
+  "parser_mode": "holistic",
+  "epochs": 8,
+  "eval_cohorts": [
+    "dev_select",
+    "dev_confirm"
+  ],
+  "name": "dev_whole"
+}

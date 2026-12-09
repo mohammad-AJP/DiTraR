@@ -1,0 +1,3272 @@
+{
+ "cohort": "dev_select",
+ "members": [
+  {
+   "run": "a3_P3_program",
+   "config": "study2/configs/a3_P3_program.json",
+   "checkpoint": "epoch_08.pt",
+   "epoch": 8
+  },
+  {
+   "run": "ens_P3_s2028",
+   "config": "experiments/new_approach_check/configs/ens_P3_s2028.json",
+   "checkpoint": "epoch_08.pt",
+   "epoch": 8
+  },
+  {
+   "run": "ens_C1b_ordinary",
+   "config": "experiments/new_approach_check/configs/ens_C1b_ordinary.json",
+   "checkpoint": "epoch_08.pt",
+   "epoch": 8
+  },
+  {
+   "run": "ens_C0_whole",
+   "config": "experiments/new_approach_check/configs/ens_C0_whole.json",
+   "checkpoint": "epoch_08.pt",
+   "epoch": 8
+  }
+ ],
+ "n_queries": 5385,
+ "n_videos": 1077,
+ "weights": "equal (mean energy); nothing tuned",
+ "subsets": {
+  "a3_P3_program": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 18.997214484679667,
+     "R5@0.5": 36.93593314763231,
+     "R10@0.5": 45.66388115134633,
+     "R100@0.5": 68.02228412256267,
+     "R1@0.7": 10.23212627669452,
+     "R5@0.7": 24.88393686165274,
+     "R10@0.7": 32.887650882079846,
+     "R100@0.7": 51.88486536675951,
+     "VR@1": 41.244196843082634
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 15.500376222723853,
+     "R5@0.5": 31.85352395284675,
+     "R10@0.5": 40.73238023576624,
+     "R100@0.5": 65.06144971156257,
+     "R1@0.7": 8.101329320290946,
+     "R5@0.7": 20.491597692500626,
+     "R10@0.7": 28.31703034863306,
+     "R100@0.7": 48.60797592174567,
+     "VR@1": 36.819663907700026
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 26.899383983572893,
+     "R5@0.5": 49.48665297741273,
+     "R10@0.5": 58.52156057494866,
+     "R100@0.5": 74.53798767967146,
+     "R1@0.7": 12.93634496919918,
+     "R5@0.7": 34.70225872689938,
+     "R10@0.7": 42.91581108829568,
+     "R100@0.7": 58.52156057494866,
+     "VR@1": 50.308008213552355
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 30.0768386388584,
+     "R5@0.5": 52.46981339187706,
+     "R10@0.5": 60.37321624588364,
+     "R100@0.5": 77.49725576289791,
+     "R1@0.7": 18.111964873765093,
+     "R5@0.7": 38.85839736553238,
+     "R10@0.7": 47.530186608122946,
+     "R100@0.7": 62.67837541163557,
+     "VR@1": 55.762897914379806
+    }
+   }
+  },
+  "ens_P3_s2028": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 18.792943361188485,
+     "R5@0.5": 36.6016713091922,
+     "R10@0.5": 45.441039925719586,
+     "R100@0.5": 67.83658310120705,
+     "R1@0.7": 10.30640668523677,
+     "R5@0.7": 25.23676880222841,
+     "R10@0.7": 33.16620241411328,
+     "R100@0.7": 51.77344475394615,
+     "VR@1": 40.947075208913645
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 15.901680461499875,
+     "R5@0.5": 31.878605467770253,
+     "R10@0.5": 40.65713569099574,
+     "R100@0.5": 64.76047153248055,
+     "R1@0.7": 8.17657386506145,
+     "R5@0.7": 21.319287684976175,
+     "R10@0.7": 28.71833458740908,
+     "R100@0.7": 48.18159016804615,
+     "VR@1": 36.51868572861801
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 24.64065708418891,
+     "R5@0.5": 47.02258726899384,
+     "R10@0.5": 55.441478439425055,
+     "R100@0.5": 73.51129363449692,
+     "R1@0.7": 11.704312114989733,
+     "R5@0.7": 33.26488706365503,
+     "R10@0.7": 43.53182751540041,
+     "R100@0.7": 58.72689938398358,
+     "VR@1": 48.25462012320328
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 28.3205268935236,
+     "R5@0.5": 51.70142700329309,
+     "R10@0.5": 61.031833150384195,
+     "R100@0.5": 78.26564215148188,
+     "R1@0.7": 18.88035126234907,
+     "R5@0.7": 38.090010976948406,
+     "R10@0.7": 47.09110867178924,
+     "R100@0.7": 63.77607025246982,
+     "VR@1": 56.42151481888035
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -0.2042711234911792,
+      "ci95_pp": [
+       -1.0403899721448469,
+       0.6685236768802229
+      ],
+      "probability_delta_nonpositive": 0.6845,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.07428040854224698,
+      "ci95_pp": [
+       -0.6499535747446611,
+       0.7799442896935933
+      ],
+      "probability_delta_nonpositive": 0.4305,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.22284122562674094,
+      "ci95_pp": [
+       -1.244661095636026,
+       0.8356545961002786
+      ],
+      "probability_delta_nonpositive": 0.674,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.2785515320334262,
+      "ci95_pp": [
+       -0.7618384401114205,
+       1.318477251624884
+      ],
+      "probability_delta_nonpositive": 0.294,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -0.18570102135561745,
+      "ci95_pp": [
+       -1.114670380687094,
+       0.7985143918291551
+      ],
+      "probability_delta_nonpositive": 0.6515,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -0.11142061281337047,
+      "ci95_pp": [
+       -1.2256267409470751,
+       1.021355617455896
+      ],
+      "probability_delta_nonpositive": 0.5815,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 0.40130423877602206,
+      "ci95_pp": [
+       -0.5526912222253078,
+       1.3686707320024822
+      ],
+      "probability_delta_nonpositive": 0.2215,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.07524454477050414,
+      "ci95_pp": [
+       -0.7099707049312678,
+       0.8796512043121932
+      ],
+      "probability_delta_nonpositive": 0.4235,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.07524454477050414,
+      "ci95_pp": [
+       -1.2820674044265594,
+       1.182687468545546
+      ],
+      "probability_delta_nonpositive": 0.554,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.40130423877602206,
+      "ci95_pp": [
+       -0.8014780012835434,
+       1.5349977666324794
+      ],
+      "probability_delta_nonpositive": 0.2455,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -0.3009781790820166,
+      "ci95_pp": [
+       -1.4250089084771194,
+       0.8501747587016925
+      ],
+      "probability_delta_nonpositive": 0.7035,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -0.4263857536995235,
+      "ci95_pp": [
+       -1.7237179873715403,
+       0.935479166614395
+      ],
+      "probability_delta_nonpositive": 0.749,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -2.2587268993839835,
+      "ci95_pp": [
+       -5.3788786761667025,
+       1.193263804271145
+      ],
+      "probability_delta_nonpositive": 0.9135,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": -1.2320328542094456,
+      "ci95_pp": [
+       -3.658722865232726,
+       1.2422360248447204
+      ],
+      "probability_delta_nonpositive": 0.858,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -3.080082135523614,
+      "ci95_pp": [
+       -6.012138384653124,
+       0.0
+      ],
+      "probability_delta_nonpositive": 0.983,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.6160164271047228,
+      "ci95_pp": [
+       -3.299139473459998,
+       4.251227714316216
+      ],
+      "probability_delta_nonpositive": 0.398,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -1.0266940451745379,
+      "ci95_pp": [
+       -4.032666187802011,
+       2.0662226442858844
+      ],
+      "probability_delta_nonpositive": 0.7685,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.2053388090349076,
+      "ci95_pp": [
+       -3.390191128741435,
+       3.6885444851185736
+      ],
+      "probability_delta_nonpositive": 0.4725,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -1.756311745334797,
+      "ci95_pp": [
+       -4.243794870547899,
+       0.7617598633411099
+      ],
+      "probability_delta_nonpositive": 0.9235,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.7683863885839737,
+      "ci95_pp": [
+       -1.3173062641061033,
+       2.854242324598518
+      ],
+      "probability_delta_nonpositive": 0.248,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 0.6586169045005489,
+      "ci95_pp": [
+       -1.5234780586266186,
+       2.970873306842876
+      ],
+      "probability_delta_nonpositive": 0.3075,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -0.43907793633369924,
+      "ci95_pp": [
+       -2.823018458197611,
+       1.9827085185148992
+      ],
+      "probability_delta_nonpositive": 0.639,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 0.7683863885839737,
+      "ci95_pp": [
+       -1.1062253158106214,
+       2.637435172088637
+      ],
+      "probability_delta_nonpositive": 0.24,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.0976948408342482,
+      "ci95_pp": [
+       -1.3277673406832453,
+       3.4832133852292473
+      ],
+      "probability_delta_nonpositive": 0.205,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "ens_C1b_ordinary": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 20.167130919220057,
+     "R5@0.5": 37.17734447539461,
+     "R10@0.5": 44.93964716805942,
+     "R100@0.5": 66.92664809656453,
+     "R1@0.7": 11.086350974930362,
+     "R5@0.7": 25.701021355617453,
+     "R10@0.7": 32.776230269266485,
+     "R100@0.7": 50.1949860724234,
+     "VR@1": 41.03992571959146
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 16.52871833458741,
+     "R5@0.5": 32.22974667669927,
+     "R10@0.5": 40.130423877602205,
+     "R100@0.5": 64.18359668924003,
+     "R1@0.7": 8.55279658891397,
+     "R5@0.7": 21.670428893905193,
+     "R10@0.7": 28.31703034863306,
+     "R100@0.7": 46.92751442187108,
+     "VR@1": 36.368196639077
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 26.488706365503077,
+     "R5@0.5": 49.07597535934292,
+     "R10@0.5": 56.87885010266941,
+     "R100@0.5": 73.71663244353182,
+     "R1@0.7": 14.989733059548255,
+     "R5@0.7": 34.90759753593429,
+     "R10@0.7": 43.3264887063655,
+     "R100@0.7": 58.72689938398358,
+     "VR@1": 49.69199178644764
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 32.711306256860595,
+     "R5@0.5": 52.46981339187706,
+     "R10@0.5": 59.60482985729967,
+     "R100@0.5": 75.30186608122942,
+     "R1@0.7": 20.08781558726674,
+     "R5@0.7": 38.41931942919869,
+     "R10@0.7": 46.65203073545554,
+     "R100@0.7": 59.934138309549944,
+     "VR@1": 56.86059275521404
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.16991643454039,
+      "ci95_pp": [
+       0.25951717734447544,
+       2.1541318477251625
+      ],
+      "probability_delta_nonpositive": 0.0075,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.8542246982358404,
+      "ci95_pp": [
+       0.055710306406685235,
+       1.6527390900649954
+      ],
+      "probability_delta_nonpositive": 0.02,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.724233983286908,
+      "ci95_pp": [
+       -1.8384401114206128,
+       0.31569173630454966
+      ],
+      "probability_delta_nonpositive": 0.907,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -0.11142061281337047,
+      "ci95_pp": [
+       -1.2627669452181987,
+       0.9842154131847726
+      ],
+      "probability_delta_nonpositive": 0.582,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -1.095636025998143,
+      "ci95_pp": [
+       -2.116991643454039,
+       -0.07428040854224698
+      ],
+      "probability_delta_nonpositive": 0.9835,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -1.689879294336119,
+      "ci95_pp": [
+       -2.8788300835654597,
+       -0.4828226555246054
+      ],
+      "probability_delta_nonpositive": 0.9975,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.0283421118635565,
+      "ci95_pp": [
+       -0.0745179647387727,
+       2.136819364040607
+      ],
+      "probability_delta_nonpositive": 0.0335,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.45146726862302483,
+      "ci95_pp": [
+       -0.4010050194425648,
+       1.2909011617238604
+      ],
+      "probability_delta_nonpositive": 0.155,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.6019563581640331,
+      "ci95_pp": [
+       -1.875845827128424,
+       0.6773878086109015
+      ],
+      "probability_delta_nonpositive": 0.83,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.0,
+      "ci95_pp": [
+       -1.284968678117951,
+       1.1806822143281819
+      ],
+      "probability_delta_nonpositive": 0.524,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -0.8778530223225482,
+      "ci95_pp": [
+       -2.1165572459343367,
+       0.3497474747474742
+      ],
+      "probability_delta_nonpositive": 0.9175,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -1.6804614998745924,
+      "ci95_pp": [
+       -3.141682467493076,
+       -0.17678128329802362
+      ],
+      "probability_delta_nonpositive": 0.9905,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -0.4106776180698152,
+      "ci95_pp": [
+       -4.150027287138662,
+       3.5646631265770305
+      ],
+      "probability_delta_nonpositive": 0.5935,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 2.0533880903490758,
+      "ci95_pp": [
+       -1.417148053059478,
+       5.41751834381551
+      ],
+      "probability_delta_nonpositive": 0.1195,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -1.6427104722792607,
+      "ci95_pp": [
+       -5.339533640048824,
+       1.8791113562059312
+      ],
+      "probability_delta_nonpositive": 0.835,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.4106776180698152,
+      "ci95_pp": [
+       -3.549060542797495,
+       4.040608514292724
+      ],
+      "probability_delta_nonpositive": 0.44,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -0.8213552361396304,
+      "ci95_pp": [
+       -3.869851199135459,
+       2.2871410032161585
+      ],
+      "probability_delta_nonpositive": 0.7295,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.2053388090349076,
+      "ci95_pp": [
+       -3.2454361054766734,
+       3.7332391944990153
+      ],
+      "probability_delta_nonpositive": 0.4745,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.6344676180021955,
+      "ci95_pp": [
+       -0.10881689152507817,
+       5.460637290962847
+      ],
+      "probability_delta_nonpositive": 0.0315,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.9758507135016465,
+      "ci95_pp": [
+       -0.22052546077216537,
+       4.23457307928346
+      ],
+      "probability_delta_nonpositive": 0.0475,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.7683863885839737,
+      "ci95_pp": [
+       -3.3769063180827885,
+       1.8786092293368932
+      ],
+      "probability_delta_nonpositive": 0.723,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -0.8781558726673985,
+      "ci95_pp": [
+       -3.559519566868617,
+       2.0677473850132015
+      ],
+      "probability_delta_nonpositive": 0.737,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -2.1953896816684964,
+      "ci95_pp": [
+       -4.520521647913823,
+       0.11111420096403408
+      ],
+      "probability_delta_nonpositive": 0.97,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -2.74423710208562,
+      "ci95_pp": [
+       -5.2803266937566455,
+       -0.3321892845238403
+      ],
+      "probability_delta_nonpositive": 0.99,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "ens_C0_whole": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 17.325905292479106,
+     "R5@0.5": 33.574744661095636,
+     "R10@0.5": 41.80129990714949,
+     "R100@0.5": 64.67966573816156,
+     "R1@0.7": 9.67502321262767,
+     "R5@0.7": 23.008356545961004,
+     "R10@0.7": 30.157845868152272,
+     "R100@0.7": 49.22934076137418,
+     "VR@1": 37.41875580315692
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 14.321545021319288,
+     "R5@0.5": 28.99423125156759,
+     "R10@0.5": 37.24604966139955,
+     "R100@0.5": 61.27414095811387,
+     "R1@0.7": 7.925758715826436,
+     "R5@0.7": 19.46325558063707,
+     "R10@0.7": 26.36067218459995,
+     "R100@0.7": 46.250313518936544,
+     "VR@1": 32.95711060948081
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 22.79260780287474,
+     "R5@0.5": 44.969199178644764,
+     "R10@0.5": 54.62012320328542,
+     "R100@0.5": 73.30595482546201,
+     "R1@0.7": 12.73100616016427,
+     "R5@0.7": 31.82751540041068,
+     "R10@0.7": 39.630390143737166,
+     "R100@0.7": 53.59342915811089,
+     "VR@1": 45.37987679671458
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 27.552140504939626,
+     "R5@0.5": 47.530186608122946,
+     "R10@0.5": 54.88474204171241,
+     "R100@0.5": 74.97255762897915,
+     "R1@0.7": 15.697036223929747,
+     "R5@0.7": 33.80900109769484,
+     "R10@0.7": 41.712403951701425,
+     "R100@0.7": 59.934138309549944,
+     "VR@1": 52.689352360043905
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -1.6713091922005572,
+      "ci95_pp": [
+       -2.6374187558031568,
+       -0.7423398328690832
+      ],
+      "probability_delta_nonpositive": 0.9995,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": -0.5571030640668524,
+      "ci95_pp": [
+       -1.2627669452181987,
+       0.1671309192200557
+      ],
+      "probability_delta_nonpositive": 0.9365,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -3.8625812441968432,
+      "ci95_pp": [
+       -4.9772516248839365,
+       -2.785515320334262
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -2.7298050139275767,
+      "ci95_pp": [
+       -3.8625812441968432,
+       -1.6527390900649954
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -3.3426183844011144,
+      "ci95_pp": [
+       -4.438254410399257,
+       -2.265552460538533
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -2.6555246053853296,
+      "ci95_pp": [
+       -3.7511606313834727,
+       -1.5222841225626766
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -1.1788312014045648,
+      "ci95_pp": [
+       -2.2631852643783072,
+       -0.10044135845613845
+      ],
+      "probability_delta_nonpositive": 0.988,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": -0.17557060446450964,
+      "ci95_pp": [
+       -0.9710013411469722,
+       0.6848714296157046
+      ],
+      "probability_delta_nonpositive": 0.678,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -3.4863305743666917,
+      "ci95_pp": [
+       -4.796589227387926,
+       -2.2601489081302124
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -1.9563581640331076,
+      "ci95_pp": [
+       -3.2169673433108796,
+       -0.7029894095783097
+      ],
+      "probability_delta_nonpositive": 0.999,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -3.787308753448708,
+      "ci95_pp": [
+       -5.052309709400481,
+       -2.4853273906234796
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -2.3576624028091295,
+      "ci95_pp": [
+       -3.7095500924596134,
+       -1.0203726744584773
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -4.1067761806981515,
+      "ci95_pp": [
+       -7.551320528211284,
+       -0.5885234921527683
+      ],
+      "probability_delta_nonpositive": 0.992,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": -0.2053388090349076,
+      "ci95_pp": [
+       -3.106075310559006,
+       2.7253668763102725
+      ],
+      "probability_delta_nonpositive": 0.579,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -3.9014373716632442,
+      "ci95_pp": [
+       -7.08534776398198,
+       -0.6275823062342224
+      ],
+      "probability_delta_nonpositive": 0.9915,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -3.2854209445585214,
+      "ci95_pp": [
+       -6.869203517428987,
+       0.0
+      ],
+      "probability_delta_nonpositive": 0.9755,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -1.2320328542094456,
+      "ci95_pp": [
+       -4.409123510178251,
+       1.8789144050104385
+      ],
+      "probability_delta_nonpositive": 0.7965,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -4.9281314168377826,
+      "ci95_pp": [
+       -8.60655737704918,
+       -1.1928429423459244
+      ],
+      "probability_delta_nonpositive": 0.9975,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -2.5246981339187706,
+      "ci95_pp": [
+       -5.1022071872227155,
+       0.0
+      ],
+      "probability_delta_nonpositive": 0.978,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": -2.4149286498353457,
+      "ci95_pp": [
+       -4.439695228969499,
+       -0.33625740109838076
+      ],
+      "probability_delta_nonpositive": 0.989,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -5.48847420417124,
+      "ci95_pp": [
+       -8.16115720082864,
+       -2.6994937179219227
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -5.817782656421515,
+      "ci95_pp": [
+       -8.630086476736166,
+       -3.0667288209931436
+      ],
+      "probability_delta_nonpositive": 1.0,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -2.5246981339187706,
+      "ci95_pp": [
+       -4.741635324346466,
+       -0.32432432432432434
+      ],
+      "probability_delta_nonpositive": 0.9875,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": -2.74423710208562,
+      "ci95_pp": [
+       -5.216426193118757,
+       -0.10989010989010989
+      ],
+      "probability_delta_nonpositive": 0.9805,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "a3_P3_program+ens_P3_s2028": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 19.461467038068708,
+     "R5@0.5": 38.4958217270195,
+     "R10@0.5": 47.01949860724234,
+     "R100@0.5": 69.43361188486537,
+     "R1@0.7": 10.75208913649025,
+     "R5@0.7": 26.369545032497676,
+     "R10@0.7": 34.243268337975856,
+     "R100@0.7": 53.05478180129991,
+     "VR@1": 42.39554317548747
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 16.252821670428894,
+     "R5@0.5": 33.65939302733885,
+     "R10@0.5": 42.43792325056434,
+     "R100@0.5": 66.56634060697266,
+     "R1@0.7": 8.55279658891397,
+     "R5@0.7": 22.04665161775771,
+     "R10@0.7": 29.64635063957863,
+     "R100@0.7": 49.862051667920746,
+     "VR@1": 38.1489841986456
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 26.488706365503077,
+     "R5@0.5": 49.48665297741273,
+     "R10@0.5": 57.08418891170432,
+     "R100@0.5": 74.74332648870636,
+     "R1@0.7": 13.75770020533881,
+     "R5@0.7": 35.728952772073924,
+     "R10@0.7": 43.3264887063655,
+     "R100@0.7": 58.52156057494866,
+     "VR@1": 49.69199178644764
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 29.747530186608124,
+     "R5@0.5": 53.787047200878156,
+     "R10@0.5": 61.690450054884735,
+     "R100@0.5": 79.14379802414928,
+     "R1@0.7": 18.77058177826564,
+     "R5@0.7": 40.28540065861691,
+     "R10@0.7": 49.50603732162459,
+     "R100@0.7": 64.10537870472008,
+     "VR@1": 57.0801317233809
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 0.46425255338904364,
+      "ci95_pp": [
+       -0.2042711234911792,
+       1.16991643454039
+      ],
+      "probability_delta_nonpositive": 0.093,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.5199628597957289,
+      "ci95_pp": [
+       0.018105849582172727,
+       1.0770659238625813
+      ],
+      "probability_delta_nonpositive": 0.025,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.3556174558960075,
+      "ci95_pp": [
+       0.5942432683379758,
+       2.116991643454039
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.3556174558960075,
+      "ci95_pp": [
+       0.5380687093779016,
+       2.1727019498607243
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.4113277623026927,
+      "ci95_pp": [
+       0.6870937790157846,
+       2.1355617455896008
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.16991643454039,
+      "ci95_pp": [
+       0.3523676880222842,
+       1.9870009285051067
+      ],
+      "probability_delta_nonpositive": 0.0035,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 0.7524454477050414,
+      "ci95_pp": [
+       -0.025177663020400944,
+       1.5896781345283924
+      ],
+      "probability_delta_nonpositive": 0.034,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.45146726862302483,
+      "ci95_pp": [
+       -0.17474225942445654,
+       1.1074963814310828
+      ],
+      "probability_delta_nonpositive": 0.085,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.705543014798094,
+      "ci95_pp": [
+       0.8023770861909716,
+       2.6094901636259644
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.329320290945573,
+      "ci95_pp": [
+       0.382109945211314,
+       2.2478063414856915
+      ],
+      "probability_delta_nonpositive": 0.002,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.5048908954100828,
+      "ci95_pp": [
+       0.6473221773628616,
+       2.3418671152101997
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.254075746175069,
+      "ci95_pp": [
+       0.2766599597585513,
+       2.1918136268047
+      ],
+      "probability_delta_nonpositive": 0.006,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -0.4106776180698152,
+      "ci95_pp": [
+       -2.6805508221862486,
+       2.074796628738537
+      ],
+      "probability_delta_nonpositive": 0.6385,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.8213552361396304,
+      "ci95_pp": [
+       -1.2121825542878175,
+       2.8987010644055555
+      ],
+      "probability_delta_nonpositive": 0.241,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -1.4373716632443532,
+      "ci95_pp": [
+       -3.5269709543568464,
+       0.6224066390041494
+      ],
+      "probability_delta_nonpositive": 0.917,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.4106776180698152,
+      "ci95_pp": [
+       -2.6531968615667125,
+       3.299654928520904
+      ],
+      "probability_delta_nonpositive": 0.4255,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 0.2053388090349076,
+      "ci95_pp": [
+       -1.965222417948107,
+       2.2921481092436946
+      ],
+      "probability_delta_nonpositive": 0.475,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.0,
+      "ci95_pp": [
+       -2.845673339625453,
+       2.637050825376407
+      ],
+      "probability_delta_nonpositive": 0.5475,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -0.32930845225027444,
+      "ci95_pp": [
+       -2.090266570709934,
+       1.515482334259625
+      ],
+      "probability_delta_nonpositive": 0.6595,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.6586169045005489,
+      "ci95_pp": [
+       -0.6507768835628537,
+       2.106430155210643
+      ],
+      "probability_delta_nonpositive": 0.183,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.3172338090010978,
+      "ci95_pp": [
+       -0.3333892617449664,
+       3.0905930994109245
+      ],
+      "probability_delta_nonpositive": 0.071,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.9758507135016465,
+      "ci95_pp": [
+       0.21832871916355093,
+       3.951809990229309
+      ],
+      "probability_delta_nonpositive": 0.0175,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.646542261251372,
+      "ci95_pp": [
+       0.11273957158962795,
+       3.142120439170455
+      ],
+      "probability_delta_nonpositive": 0.015,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.4270032930845225,
+      "ci95_pp": [
+       -0.4297152146776207,
+       3.285870755750274
+      ],
+      "probability_delta_nonpositive": 0.08,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "a3_P3_program+ens_C1b_ordinary": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 21.021355617455896,
+     "R5@0.5": 39.46146703806871,
+     "R10@0.5": 47.056638811513466,
+     "R100@0.5": 69.21077065923863,
+     "R1@0.7": 11.90343546889508,
+     "R5@0.7": 27.650882079851442,
+     "R10@0.7": 35.00464252553389,
+     "R100@0.7": 53.42618384401114,
+     "VR@1": 42.71123491179202
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 17.531978931527465,
+     "R5@0.5": 34.5121645347379,
+     "R10@0.5": 42.48808628041134,
+     "R100@0.5": 66.51617757712566,
+     "R1@0.7": 9.405568096313017,
+     "R5@0.7": 23.225482819162277,
+     "R10@0.7": 30.67469275144219,
+     "R100@0.7": 50.38876348131427,
+     "VR@1": 38.04865813895159
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 28.336755646817245,
+     "R5@0.5": 50.92402464065708,
+     "R10@0.5": 57.49486652977412,
+     "R100@0.5": 74.74332648870636,
+     "R1@0.7": 13.75770020533881,
+     "R5@0.7": 38.398357289527716,
+     "R10@0.7": 44.76386036960985,
+     "R100@0.7": 59.95893223819302,
+     "VR@1": 50.92402464065708
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 32.38199780461032,
+     "R5@0.5": 54.99451152579583,
+     "R10@0.5": 61.47091108671789,
+     "R100@0.5": 78.04610318331504,
+     "R1@0.7": 21.844127332601538,
+     "R5@0.7": 41.27332601536773,
+     "R10@0.7": 48.73765093304062,
+     "R100@0.7": 63.22722283205269,
+     "VR@1": 58.72667398463227
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.02414113277623,
+      "ci95_pp": [
+       1.2999071494893222,
+       2.7669452181987
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.6713091922005572,
+      "ci95_pp": [
+       1.0580315691736304,
+       2.3026926648096566
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.392757660167131,
+      "ci95_pp": [
+       0.5566388115134634,
+       2.2469823584029713
+      ],
+      "probability_delta_nonpositive": 0.0015,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.116991643454039,
+      "ci95_pp": [
+       1.2070566388115134,
+       2.953110492107704
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.1884865366759516,
+      "ci95_pp": [
+       0.3528319405756732,
+       1.9870009285051067
+      ],
+      "probability_delta_nonpositive": 0.001,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.5413184772516249,
+      "ci95_pp": [
+       0.5942432683379758,
+       2.507428040854222
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.0316027088036117,
+      "ci95_pp": [
+       1.239524019760034,
+       2.865185765941046
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.3042387760220717,
+      "ci95_pp": [
+       0.6299928321040688,
+       1.9900497512437811
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.7557060446450965,
+      "ci95_pp": [
+       0.7514233380705037,
+       2.749364247232339
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.3576624028091295,
+      "ci95_pp": [
+       1.4038079060344608,
+       3.29560455091513
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.45472786556308,
+      "ci95_pp": [
+       0.4997631027051988,
+       2.4269875449738323
+      ],
+      "probability_delta_nonpositive": 0.0005,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.780787559568598,
+      "ci95_pp": [
+       0.6527334208201033,
+       2.94493355971447
+      ],
+      "probability_delta_nonpositive": 0.002,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.4373716632443532,
+      "ci95_pp": [
+       -1.2448779772431224,
+       4.1410015205793655
+      ],
+      "probability_delta_nonpositive": 0.163,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.8213552361396304,
+      "ci95_pp": [
+       -1.2097998563406034,
+       2.9047152802339515
+      ],
+      "probability_delta_nonpositive": 0.239,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -1.0266940451745379,
+      "ci95_pp": [
+       -3.8465447154471546,
+       1.8255578093306288
+      ],
+      "probability_delta_nonpositive": 0.78,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.8480492813141685,
+      "ci95_pp": [
+       -1.202709061848393,
+       4.732754231895124
+      ],
+      "probability_delta_nonpositive": 0.1325,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 0.2053388090349076,
+      "ci95_pp": [
+       -2.2269469405220366,
+       2.637050825376407
+      ],
+      "probability_delta_nonpositive": 0.4745,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.4373716632443532,
+      "ci95_pp": [
+       -1.440329218106996,
+       4.384310710520502
+      ],
+      "probability_delta_nonpositive": 0.1875,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.305159165751921,
+      "ci95_pp": [
+       0.0,
+       4.651604676413401
+      ],
+      "probability_delta_nonpositive": 0.0265,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 3.7321624588364433,
+      "ci95_pp": [
+       1.9693116188972988,
+       5.518353901623965
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 1.0976948408342482,
+      "ci95_pp": [
+       -1.003541768441622,
+       3.162572680994128
+      ],
+      "probability_delta_nonpositive": 0.1665,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.2074643249176729,
+      "ci95_pp": [
+       -0.9836065573770492,
+       3.493832835363516
+      ],
+      "probability_delta_nonpositive": 0.155,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 0.5488474204171241,
+      "ci95_pp": [
+       -1.2141280353200883,
+       2.185852136169602
+      ],
+      "probability_delta_nonpositive": 0.291,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.5488474204171241,
+      "ci95_pp": [
+       -1.4445652173913044,
+       2.4868243243243224
+      ],
+      "probability_delta_nonpositive": 0.3155,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "a3_P3_program+ens_C0_whole": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 19.832869080779943,
+     "R5@0.5": 37.82729805013928,
+     "R10@0.5": 46.01671309192201,
+     "R100@0.5": 69.19220055710306,
+     "R1@0.7": 11.364902506963787,
+     "R5@0.7": 26.05385329619313,
+     "R10@0.7": 33.444753946146704,
+     "R100@0.7": 53.259052924791085,
+     "VR@1": 42.20984215413185
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 16.629044394281415,
+     "R5@0.5": 32.95711060948081,
+     "R10@0.5": 41.18384750438926,
+     "R100@0.5": 66.24028091296714,
+     "R1@0.7": 9.179834462001505,
+     "R5@0.7": 22.04665161775771,
+     "R10@0.7": 29.119638826185103,
+     "R100@0.7": 50.18811136192626,
+     "VR@1": 37.94833207925758
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 26.488706365503077,
+     "R5@0.5": 49.48665297741273,
+     "R10@0.5": 57.49486652977412,
+     "R100@0.5": 76.38603696098562,
+     "R1@0.7": 15.195071868583163,
+     "R5@0.7": 37.37166324435318,
+     "R10@0.7": 42.91581108829568,
+     "R100@0.7": 58.72689938398358,
+     "VR@1": 50.92402464065708
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 30.29637760702525,
+     "R5@0.5": 52.908891328210764,
+     "R10@0.5": 61.031833150384195,
+     "R100@0.5": 78.26564215148188,
+     "R1@0.7": 18.88035126234907,
+     "R5@0.7": 37.54116355653128,
+     "R10@0.7": 47.310647639956095,
+     "R100@0.7": 63.77607025246982,
+     "VR@1": 56.2019758507135
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 0.8356545961002786,
+      "ci95_pp": [
+       0.055246053853296215,
+       1.6527390900649954
+      ],
+      "probability_delta_nonpositive": 0.0195,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.1327762302692665,
+      "ci95_pp": [
+       0.5013927576601671,
+       1.745589600742804
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 0.3528319405756732,
+      "ci95_pp": [
+       -0.46471680594243264,
+       1.1884865366759516
+      ],
+      "probability_delta_nonpositive": 0.225,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.5571030640668524,
+      "ci95_pp": [
+       -0.31615598885793866,
+       1.4113277623026927
+      ],
+      "probability_delta_nonpositive": 0.1135,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.16991643454039,
+      "ci95_pp": [
+       0.4080779944289694,
+       1.9131847725162463
+      ],
+      "probability_delta_nonpositive": 0.0005,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.3741875580315692,
+      "ci95_pp": [
+       0.5380687093779016,
+       2.284122562674095
+      ],
+      "probability_delta_nonpositive": 0.0005,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.1286681715575622,
+      "ci95_pp": [
+       0.2527937668471838,
+       2.044677031397372
+      ],
+      "probability_delta_nonpositive": 0.006,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.0785051417105593,
+      "ci95_pp": [
+       0.3739538739063609,
+       1.7782476381123218
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 0.45146726862302483,
+      "ci95_pp": [
+       -0.5305743475560865,
+       1.4547461181084445
+      ],
+      "probability_delta_nonpositive": 0.198,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.8026084775520441,
+      "ci95_pp": [
+       -0.1268965543436768,
+       1.7948861539753842
+      ],
+      "probability_delta_nonpositive": 0.051,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.1788312014045648,
+      "ci95_pp": [
+       0.27700308236222426,
+       2.0051258515542805
+      ],
+      "probability_delta_nonpositive": 0.0045,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.580135440180587,
+      "ci95_pp": [
+       0.5995241723320976,
+       2.6077081682689602
+      ],
+      "probability_delta_nonpositive": 0.0015,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": -0.4106776180698152,
+      "ci95_pp": [
+       -3.21317528177225,
+       2.500130480167014
+      ],
+      "probability_delta_nonpositive": 0.6235,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 2.2587268993839835,
+      "ci95_pp": [
+       0.0,
+       4.752312081857536
+      ],
+      "probability_delta_nonpositive": 0.034,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -1.0266940451745379,
+      "ci95_pp": [
+       -3.854771322782243,
+       1.6461753850069998
+      ],
+      "probability_delta_nonpositive": 0.793,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 0.0,
+      "ci95_pp": [
+       -2.947523872973573,
+       2.761890197277868
+      ],
+      "probability_delta_nonpositive": 0.531,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.8480492813141685,
+      "ci95_pp": [
+       -0.6122761988230875,
+       4.174960674367158
+      ],
+      "probability_delta_nonpositive": 0.082,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.2053388090349076,
+      "ci95_pp": [
+       -2.2964509394572024,
+       2.6916509883765873
+      ],
+      "probability_delta_nonpositive": 0.472,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 0.21953896816684962,
+      "ci95_pp": [
+       -1.843867836761419,
+       2.1134593993325916
+      ],
+      "probability_delta_nonpositive": 0.4315,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 0.7683863885839737,
+      "ci95_pp": [
+       -0.7786646137381054,
+       2.3887079261672097
+      ],
+      "probability_delta_nonpositive": 0.181,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 0.6586169045005489,
+      "ci95_pp": [
+       -1.4055580009977404,
+       2.7535321391194283
+      ],
+      "probability_delta_nonpositive": 0.283,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": -0.21953896816684962,
+      "ci95_pp": [
+       -2.4258474446931153,
+       2.0390122955573577
+      ],
+      "probability_delta_nonpositive": 0.577,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 0.7683863885839737,
+      "ci95_pp": [
+       -0.868668323095845,
+       2.420442375363363
+      ],
+      "probability_delta_nonpositive": 0.1915,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.0976948408342482,
+      "ci95_pp": [
+       -0.9847096761823503,
+       3.0905930994109245
+      ],
+      "probability_delta_nonpositive": 0.1555,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "ENS3:a3_P3_program+ens_P3_s2028+ens_C1b_ordinary": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 20.817084493964717,
+     "R5@0.5": 40.0,
+     "R10@0.5": 48.13370473537604,
+     "R100@0.5": 69.99071494893222,
+     "R1@0.7": 11.90343546889508,
+     "R5@0.7": 28.022284122562674,
+     "R10@0.7": 35.357474466109565,
+     "R100@0.7": 54.52181987000928,
+     "VR@1": 43.008356545961
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 17.28116378229245,
+     "R5@0.5": 35.28969149736644,
+     "R10@0.5": 43.4913468773514,
+     "R100@0.5": 67.36894908452471,
+     "R1@0.7": 9.606220215701027,
+     "R5@0.7": 23.702031602708804,
+     "R10@0.7": 30.825181840983195,
+     "R100@0.7": 51.49235013794833,
+     "VR@1": 38.42488086280411
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 28.54209445585216,
+     "R5@0.5": 50.513347022587276,
+     "R10@0.5": 57.90554414784395,
+     "R100@0.5": 74.12731006160165,
+     "R1@0.7": 13.963039014373715,
+     "R5@0.7": 39.01437371663244,
+     "R10@0.7": 44.969199178644764,
+     "R100@0.7": 59.13757700205339,
+     "VR@1": 50.92402464065708
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 32.16245883644347,
+     "R5@0.5": 54.99451152579583,
+     "R10@0.5": 63.22722283205269,
+     "R100@0.5": 79.25356750823272,
+     "R1@0.7": 20.856201975850713,
+     "R5@0.7": 41.05378704720088,
+     "R10@0.7": 50.054884742041715,
+     "R100@0.7": 65.31284302963776,
+     "VR@1": 58.83644346871569
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.819870009285051,
+      "ci95_pp": [
+       1.0770659238625813,
+       2.5812441968430826
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.6713091922005572,
+      "ci95_pp": [
+       1.095636025998143,
+       2.2469823584029713
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.469823584029712,
+      "ci95_pp": [
+       1.6341689879294337,
+       3.2497678737233056
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.469823584029712,
+      "ci95_pp": [
+       1.5784586815227484,
+       3.3426183844011144
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.9684308263695451,
+      "ci95_pp": [
+       1.1884865366759516,
+       2.785515320334262
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 2.636954503249768,
+      "ci95_pp": [
+       1.745589600742804,
+       3.584029712163417
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.780787559568598,
+      "ci95_pp": [
+       0.9316792162353771,
+       2.628968135838498
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.5048908954100828,
+      "ci95_pp": [
+       0.862816222045194,
+       2.17991476044029
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.7589666415851517,
+      "ci95_pp": [
+       1.7592249384646277,
+       3.6862917426235153
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.508151492350138,
+      "ci95_pp": [
+       1.5528645665740244,
+       3.4857633418625262
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 2.307499372962127,
+      "ci95_pp": [
+       1.4105522501849928,
+       3.250868434764514
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 2.8843742162026587,
+      "ci95_pp": [
+       1.8614254190115722,
+       3.9376378945472554
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.6427104722792607,
+      "ci95_pp": [
+       -1.0163119070090905,
+       4.526748971193416
+      ],
+      "probability_delta_nonpositive": 0.1255,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.0266940451745379,
+      "ci95_pp": [
+       -1.053025191183086,
+       3.278688524590164
+      ],
+      "probability_delta_nonpositive": 0.1975,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": -0.6160164271047228,
+      "ci95_pp": [
+       -3.1512605042016806,
+       2.0287080349381115
+      ],
+      "probability_delta_nonpositive": 0.7115,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.0533880903490758,
+      "ci95_pp": [
+       -0.8333333333333334,
+       4.960790851610351
+      ],
+      "probability_delta_nonpositive": 0.111,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": -0.4106776180698152,
+      "ci95_pp": [
+       -2.845673339625453,
+       2.0494972114247068
+      ],
+      "probability_delta_nonpositive": 0.6545,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 0.6160164271047228,
+      "ci95_pp": [
+       -2.231237322515213,
+       3.491119625732973
+      ],
+      "probability_delta_nonpositive": 0.3785,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.0856201975850714,
+      "ci95_pp": [
+       0.0,
+       4.3431053203040175
+      ],
+      "probability_delta_nonpositive": 0.03,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 2.74423710208562,
+      "ci95_pp": [
+       1.0111228414146747,
+       4.405369238785466
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.854006586169045,
+      "ci95_pp": [
+       0.8987758590352664,
+       4.851291524590443
+      ],
+      "probability_delta_nonpositive": 0.0005,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.5246981339187706,
+      "ci95_pp": [
+       0.3328901147606437,
+       4.8462912251458485
+      ],
+      "probability_delta_nonpositive": 0.015,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.756311745334797,
+      "ci95_pp": [
+       0.10832776833414279,
+       3.402854006586169
+      ],
+      "probability_delta_nonpositive": 0.024,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 2.6344676180021955,
+      "ci95_pp": [
+       0.5517406723844679,
+       4.6792114390642
+      ],
+      "probability_delta_nonpositive": 0.0085,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  },
+  "ENS4:a3_P3_program+ens_P3_s2028+ens_C1b_ordinary+ens_C0_whole": {
+   "metrics": {
+    "all": {
+     "n_queries": 5385,
+     "R1@0.5": 21.429897864438257,
+     "R5@0.5": 40.11142061281337,
+     "R10@0.5": 48.152274837511605,
+     "R100@0.5": 70.39925719591457,
+     "R1@0.7": 12.219127205199628,
+     "R5@0.7": 28.022284122562674,
+     "R10@0.7": 35.598885793871865,
+     "R100@0.7": 54.7075208913649,
+     "VR@1": 43.41689879294336
+    },
+    "v": {
+     "n_queries": 3987,
+     "R1@0.5": 18.083772259844494,
+     "R5@0.5": 35.33985452721345,
+     "R10@0.5": 43.566591422121896,
+     "R100@0.5": 67.77025332330072,
+     "R1@0.7": 9.882116879859543,
+     "R5@0.7": 23.702031602708804,
+     "R10@0.7": 31.251567594682715,
+     "R100@0.7": 51.718083772259845,
+     "VR@1": 39.15224479558566
+    },
+    "t": {
+     "n_queries": 487,
+     "R1@0.5": 28.131416837782343,
+     "R5@0.5": 50.308008213552355,
+     "R10@0.5": 58.932238193018485,
+     "R100@0.5": 76.59137577002053,
+     "R1@0.7": 14.784394250513348,
+     "R5@0.7": 39.42505133470226,
+     "R10@0.7": 45.790554414784395,
+     "R100@0.7": 59.54825462012321,
+     "VR@1": 50.308008213552355
+    },
+    "vt": {
+     "n_queries": 911,
+     "R1@0.5": 32.491767288693744,
+     "R5@0.5": 55.54335894621295,
+     "R10@0.5": 62.45883644346871,
+     "R100@0.5": 78.59495060373216,
+     "R1@0.7": 21.07574094401756,
+     "R5@0.7": 40.83424807903403,
+     "R10@0.7": 49.176728869374315,
+     "R100@0.7": 65.20307354555433,
+     "VR@1": 58.397365532382
+    }
+   },
+   "minus_base": {
+    "all": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.4326833797585885,
+      "ci95_pp": [
+       1.6713091922005572,
+       3.2683379758588673
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.9870009285051067,
+      "ci95_pp": [
+       1.3370473537604457,
+       2.636954503249768
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.488393686165274,
+      "ci95_pp": [
+       1.6151346332404828,
+       3.361188486536676
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.711234911792015,
+      "ci95_pp": [
+       1.819870009285051,
+       3.6030640668523652
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 2.376973073351903,
+      "ci95_pp": [
+       1.5413184772516249,
+       3.1573816155988834
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 2.8226555246053855,
+      "ci95_pp": [
+       1.8755803156917363,
+       3.806870937790158
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 5385,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "v": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.583396037120642,
+      "ci95_pp": [
+       1.7025006126343805,
+       3.5114444253240067
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.780787559568598,
+      "ci95_pp": [
+       1.0749262964348043,
+       2.502524238216085
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.834211186355656,
+      "ci95_pp": [
+       1.8031555905618044,
+       3.864588917811297
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.9345372460496613,
+      "ci95_pp": [
+       1.9490133149762867,
+       3.9184374778430597
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 2.708803611738149,
+      "ci95_pp": [
+       1.7110470760268295,
+       3.677178782435561
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 3.1101078505141713,
+      "ci95_pp": [
+       2.0206740493388886,
+       4.264407380144017
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 3987,
+      "n_video_clusters": 1077,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "t": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 1.2320328542094456,
+      "ci95_pp": [
+       -1.6739932560069204,
+       4.330120558916247
+      ],
+      "probability_delta_nonpositive": 0.2195,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 1.8480492813141685,
+      "ci95_pp": [
+       -0.41237113402061853,
+       4.384593164480505
+      ],
+      "probability_delta_nonpositive": 0.073,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 0.4106776180698152,
+      "ci95_pp": [
+       -2.510723954853908,
+       3.2588220624298594
+      ],
+      "probability_delta_nonpositive": 0.413,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 2.8747433264887063,
+      "ci95_pp": [
+       -0.4098994422849417,
+       5.988116741723164
+      ],
+      "probability_delta_nonpositive": 0.0455,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 2.0533880903490758,
+      "ci95_pp": [
+       -0.6173477196204469,
+       4.7819538288288275
+      ],
+      "probability_delta_nonpositive": 0.08,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 1.0266940451745379,
+      "ci95_pp": [
+       -1.6913319238900635,
+       3.9920176931532083
+      ],
+      "probability_delta_nonpositive": 0.269,
+      "n_queries": 487,
+      "n_video_clusters": 340,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    },
+    "vt": {
+     "R1@0.5": {
+      "metric": "R1@0.5",
+      "delta_b_minus_a_pp": 2.4149286498353457,
+      "ci95_pp": [
+       0.22295303960922763,
+       4.694708767583233
+      ],
+      "probability_delta_nonpositive": 0.0135,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R1@0.7": {
+      "metric": "R1@0.7",
+      "delta_b_minus_a_pp": 2.96377607025247,
+      "ci95_pp": [
+       1.2020549777912557,
+       4.835644937586682
+      ],
+      "probability_delta_nonpositive": 0.0,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.5": {
+      "metric": "R10@0.5",
+      "delta_b_minus_a_pp": 2.0856201975850714,
+      "ci95_pp": [
+       -0.10824576187171607,
+       4.362526010374842
+      ],
+      "probability_delta_nonpositive": 0.0325,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R10@0.7": {
+      "metric": "R10@0.7",
+      "delta_b_minus_a_pp": 1.646542261251372,
+      "ci95_pp": [
+       -0.4435207775610745,
+       3.8677009906648867
+      ],
+      "probability_delta_nonpositive": 0.0805,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.5": {
+      "metric": "R100@0.5",
+      "delta_b_minus_a_pp": 1.0976948408342482,
+      "ci95_pp": [
+       -0.5531280046308106,
+       2.820109874563802
+      ],
+      "probability_delta_nonpositive": 0.1185,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     },
+     "R100@0.7": {
+      "metric": "R100@0.7",
+      "delta_b_minus_a_pp": 2.5246981339187706,
+      "ci95_pp": [
+       0.5481857618938175,
+       4.6224031408152015
+      ],
+      "probability_delta_nonpositive": 0.011,
+      "n_queries": 911,
+      "n_video_clusters": 615,
+      "iterations": 2000,
+      "seed": 2027,
+      "procedure": "paired percentile bootstrap, video-cluster sampling, query-weighted recall"
+     }
+    }
+   }
+  }
+ },
+ "base_member_equals_saved_arm_A_top1": 5385,
+ "seconds_per_query_all_members_and_subsets": 0.03691841469058973
+}

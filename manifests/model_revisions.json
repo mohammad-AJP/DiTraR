@@ -1,0 +1,6 @@
+{
+  "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "BAAI/bge-base-en-v1.5": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "google/electra-large-discriminator": "c13c3df7efadc2162f42588bd28eb4e187d602a5",
+  "Qwen/Qwen3.5-27B": "fc05daec18b0a78c049392ed2e771dde82bdf654"
+}

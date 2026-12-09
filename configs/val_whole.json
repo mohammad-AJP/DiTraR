@@ -1,0 +1,8 @@
+{
+  "parser_mode": "holistic",
+  "epochs": 8,
+  "train_cohort": "official_train_full",
+  "eval_cohorts": [],
+  "model": {},
+  "name": "val_whole"
+}

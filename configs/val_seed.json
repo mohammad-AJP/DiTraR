@@ -1,0 +1,15 @@
+{
+  "parser_mode": "program",
+  "epochs": 8,
+  "seed": 2028,
+  "train_cohort": "official_train_full",
+  "eval_cohorts": [],
+  "model": {
+    "evidence_budget": [
+      2.5,
+      1.6,
+      1.1
+    ]
+  },
+  "name": "val_seed"
+}

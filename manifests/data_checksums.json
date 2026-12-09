@@ -1,0 +1,18 @@
+{
+  "official_train.jsonl": {
+    "sha256": "ca6393a8afbedb041029e6f03a00d16cb7dcca0d4bdab2fa50358e192087d15a",
+    "bytes": 16699753
+  },
+  "official_val.jsonl": {
+    "sha256": "033d358632c5333cc5492ff308d4dd2c85f714f352bc92cd35fbae5797c5fbec",
+    "bytes": 2088256
+  },
+  "video2dur_idx.json": {
+    "sha256": "b2ce724dbd0e6be11226ec1e97ad358ce79e1df94856569cff4e65125f063ae5",
+    "bytes": 990120
+  },
+  "tvqa_preprocessed_subtitles.jsonl": {
+    "sha256": "00294cbd3c1c4c3842c470307b0397ef842b0ff6d292391542553c7673da4b33",
+    "bytes": 45487391
+  }
+}
